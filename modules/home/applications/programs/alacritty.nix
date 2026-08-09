@@ -11,44 +11,34 @@
         settings = {
           colors = {
             primary = {
-              background = "#242424";
-              foreground = "#e3dede";
+              background = "#282828";
+              foreground = "#ebdbb2";
             };
-
             cursor = {
-              text = "#242424";
-              cursor = "#f2a766";
+              text = "#282828";
+              cursor = "#fe8019";
             };
-
-            selection = {
-              text = "CellForeground";
-              background = "#c678dd";
-            };
-
             normal = {
-              black = "#242424";
-              red = "#e05f5f";
-              green = "#8daf67";
-              yellow = "#e6b450";
-              blue = "#81A2C7";
-              magenta = "#cdabcf";
-              cyan = "#f0f0bb";
-              white = "#e3dede";
+              black = "#282828";
+              red = "#fb4934";
+              green = "#b8bb26";
+              yellow = "#fabd2f";
+              blue = "#83a598";
+              magenta = "#d3869b";
+              cyan = "#8ec07c";
+              white = "#a89984";
             };
-
             bright = {
-              black = "#505050";
-              red = "#ff7b7b";
-              green = "#a8cf7a";
-              yellow = "#ffc900";
-              blue = "#9cc5e8";
-              magenta = "#e4b8e8";
-              cyan = "#9ccbe8";
-              white = "#ffffff";
+              black = "#928374";
+              red = "#fb4934";
+              green = "#b8bb26";
+              yellow = "#fabd2f";
+              blue = "#83a598";
+              magenta = "#d3869b";
+              cyan = "#8ec07c";
+              white = "#ebdbb2";
             };
-
           };
-
           cursor = {
             style = {
               shape = "Block";
