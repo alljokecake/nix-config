@@ -3,11 +3,10 @@ let
   hm = config.flake.modules.homeManager;
 in
 {
-  # FIXME: There should be a better way of declaring this
-  flake.modules.homeManager."ilhan.applications" = {
+  flake.modules.homeManager.ilhan = {
     imports = [
-      hm."ilhan.profile"
-      hm.packages
+      ./_profile.nix
+      ./_packages.nix
 
       # hm.git
 

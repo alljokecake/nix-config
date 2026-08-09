@@ -13,7 +13,7 @@ in
     ];
 
     home-manager.sharedModules = [
-      hm."${meta.primaryUser}.applications"
+      hm.${meta.primaryUser}
     ];
 
     i18n.defaultLocale = "en_US.UTF-8";

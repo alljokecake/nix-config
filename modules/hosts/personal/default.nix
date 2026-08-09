@@ -12,7 +12,7 @@ in
     ];
 
     home-manager.sharedModules = [
-      hm."${meta.primaryUser}.applications"
+      hm.${meta.primaryUser}
     ];
 
     system.stateVersion = 6;
