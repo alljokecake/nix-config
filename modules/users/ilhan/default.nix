@@ -13,6 +13,7 @@ in
       hm.fish
       hm.neovim
       hm.tmux
+      hm.direnv
 
       hm.alacritty
     ];
