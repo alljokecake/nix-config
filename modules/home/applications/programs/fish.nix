@@ -59,7 +59,7 @@
 
               # Change ID
               set_color cyan
-              printf '@%s' $change_id
+              printf ' @%s' $change_id
 
               # Bookmarks
               if test -n "$bookmarks"
@@ -100,12 +100,22 @@
           end
 
 
-          # Try JJ first, then other VCSs
+          # Try jj first, then other VCSs.
+          # Return success only when a VCS prompt was printed.
           function fish_vcs_prompt --description "Print all vcs prompts"
               fish_jj_prompt $argv
-              or fish_git_prompt $argv
-              or fish_hg_prompt $argv
-              or fish_fossil_prompt $argv
+              and return 0
+
+              fish_git_prompt $argv
+              and return 0
+
+              fish_hg_prompt $argv
+              and return 0
+
+              fish_fossil_prompt $argv
+              and return 0
+
+              return 1
           end
 
 
@@ -117,18 +127,11 @@
               set_color magenta
               printf '%s' $pwd
 
-              # VCS information
-              set_color normal
-              printf ' '
-
               fish_vcs_prompt
 
               # Prompt arrow
-              set_color normal
-              printf ' '
-
               set_color white
-              printf ' '
+              printf '  '
 
               set_color normal
           end
