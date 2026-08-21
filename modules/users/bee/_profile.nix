@@ -1,6 +1,6 @@
 {
   programs.git.settings.user = {
-    email = ""; # agenix
+    email = "71264811+alljokecake@users.noreply.github.com";
     name = "alljokecake";
   };
 }
