@@ -1,6 +1,11 @@
 {
   flake.modules.darwin.users =
-    { config, lib, pkgs, ... }:
+    {
+      config,
+      lib,
+      pkgs,
+      ...
+    }:
     {
       options.primaryUser = lib.mkOption {
         type = lib.types.str;
@@ -11,7 +16,6 @@
         programs.fish.enable = true; # FIXME
 
         users.knownUsers = [ config.primaryUser ];
-
 
         users.users.${config.primaryUser} = {
           uid = 501; # Add comment

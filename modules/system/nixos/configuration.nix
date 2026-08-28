@@ -27,7 +27,6 @@
       inputs.nixpkgs.lib.nixosSystem {
         modules = [
           inputs.home-manager.nixosModules.home-manager
-          config.flake.modules.generic.hmIntegration
           {
             networking.hostName = lib.mkDefault name;
           }

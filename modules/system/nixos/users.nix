@@ -1,6 +1,11 @@
 {
   flake.modules.nixos.users =
-    { config, lib, pkgs, ... }:
+    {
+      config,
+      lib,
+      pkgs,
+      ...
+    }:
     {
       options.primaryUser = lib.mkOption {
         type = lib.types.str;

@@ -7,5 +7,6 @@
     curlMinimal
     tree
     fd
+    skim
   ];
 }

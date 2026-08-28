@@ -40,7 +40,7 @@
 
 
           # Prompt colors
-          set --global fish_color_cwd magenta
+          set --global fish_color_cwd yellow
 
           set fish_color_command blue
           set fish_color_param cyan
@@ -124,13 +124,13 @@
               set -l pwd (prompt_pwd)
 
               # Working directory
-              set_color magenta
+              set_color green
               printf '%s' $pwd
 
               fish_vcs_prompt
 
               # Prompt arrow
-              set_color white
+              set_color normal
               printf '  '
 
               set_color normal

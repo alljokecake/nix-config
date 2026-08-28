@@ -5,8 +5,8 @@
       dock = {
         autohide = true;
         orientation = "right";
-        tilesize = 60;
-        largesize = 65;
+        tilesize = 54;
+        largesize = 60;
 
         show-recents = false;
         minimize-to-application = true;
@@ -33,8 +33,6 @@
       };
 
       NSGlobalDomain = {
-        # Dark mode
-        AppleInterfaceStyle = "Dark";
 
         # 12-hour clock
         AppleICUForce24HourTime = false;
@@ -76,6 +74,17 @@
         TrackpadPinch = true;
         TrackpadRotate = true;
         TrackpadMomentumScroll = true;
+      };
+
+      # FIXME: Not working for some reason
+      CustomUserPreferences = {
+        "com.apple.SoftwareUpdate" = {
+          # silences minor update notifications
+          UserNotificationDate = "2030-01-01 00:00:00 +0000";
+
+          # silences major os upgrade notifications
+          MajorOSUserNotificationDate = "2030-01-01 00:00:00 +0000";
+        };
       };
     };
   };

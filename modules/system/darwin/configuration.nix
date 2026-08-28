@@ -27,7 +27,6 @@
       inputs.nix-darwin.lib.darwinSystem {
         modules = [
           inputs.home-manager.darwinModules.home-manager
-          config.flake.modules.generic.hmIntegration
           cfg.module
         ];
       }

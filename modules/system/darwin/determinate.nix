@@ -5,6 +5,7 @@
     {
       imports = [ inputs.determinate.darwinModules.default ];
 
+      # https://docs.determinate.systems/guides/nix-darwin/#configure-determinate-nix
       determinateNix = {
         enable = true;
 
