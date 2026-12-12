@@ -1,9 +1,5 @@
 # My personal nix-config
 
-## Why [Nix](https://nixos.org/)
-Not even answering this
-
-
 ### Why [Determinate Nix](https://docs.determinate.systems/determinate-nix/)
 
 - [Adds great special futures that I think should already be in upstream Nix](https://docs.determinate.systems/determinate-nix/#special-features)
@@ -16,17 +12,9 @@ Not even answering this
 #### Trade-offs / Downsides
 
 - Closed-source daemon
-- Dropped upstream support - which is fine imo ([Mixed opinions on this reddit discussion](https://www.reddit.com/r/NixOS/comments/1ndh3yd/dropping_upstream_nix_from_determinate_nix/)
+- Dropped upstream support - which is fine imo ([Mixed opinions on this reddit discussion](https://www.reddit.com/r/NixOS/comments/1ndh3yd/dropping_upstream_nix_from_determinate_nix/))
 - Corporate Control :(
 
-### [Home Manager](https://github.com/nix-community/home-manager)
+### [home-manager](https://github.com/nix-community/home-manager)
 
 ### [nix-darwin](https://github.com/nix-darwin/nix-darwin)
-
-### Helpful Resources
-
-- https://github.com/Doc-Steve/dendritic-design-with-flake-parts
-
----
-
-`emacs sucks`

@@ -1,4 +1,0 @@
-{
-  flake.modules.darwin.keyboard = {
-  };
-}
