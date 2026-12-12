@@ -1,9 +1,14 @@
 {
+  pkgs,
+  ...
+}:
+{
   programs.brave = {
     enable = true;
 
+    nativeMessagingHosts = [ pkgs.keepassxc ];
+
     extensions = [
-      "cjpalhdlnbpafiamejdnhcphjbkeiagm" # ublock origin
       "eimadpbcbfnmbkopoojfekhnkhdbieeh" # dark reader
       "oboonakemofpalcgghocfoadofidjkkk" # keepassxc
       "pkehgijcmpdhfbdbbnkijodmdjhbjlgp" # privacy badger
