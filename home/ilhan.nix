@@ -9,6 +9,7 @@
     ./programs/direnv.nix
     ./programs/alacritty.nix
     ./programs/brave.nix
+    ./programs/keepassxc.nix
   ];
 
   home.stateVersion = "26.05";
@@ -21,7 +22,6 @@
     tree
     fd
     skim
-    keepassxc
   ];
 
   # https://github.com/nix-community/home-manager/pull/9272
