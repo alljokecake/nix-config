@@ -46,7 +46,13 @@
       email = "71264811+alljokecake@users.noreply.github.com";
       name = "alljokecake";
     };
-    ui.editor = "nvim";
+    ui = {
+      editor = "nvim";
+      merge-editor = "vimdiff";
+    };
+
+    merge-tools.vimdiff.program = "nvim";
+
     signing = {
       backend = "ssh";
       behavior = "own";
