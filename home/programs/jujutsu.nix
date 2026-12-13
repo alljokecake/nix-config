@@ -11,6 +11,11 @@
           ];
           diff-formatter = ":git";
           diff-editor = ":builtin";
+
+          default-command = [
+            "log"
+            "--reversed"
+          ];
         };
       };
     };
