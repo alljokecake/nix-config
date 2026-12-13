@@ -1,0 +1,33 @@
+{
+	"name": "Vimium C",
+	"@time": "12/12/2026, 6:10:01 PM",
+	"time": 1797127801642,
+	"environment": {
+		"extension": "2.13.1",
+		"platform": "mac",
+		"chromium": 159
+	},
+	"exclusionRules": [
+		{
+			"passKeys": "",
+			"pattern": ":https://monkeytype.com/"
+		}
+	],
+	"keyLayout": 2,
+	"keyMappings": [
+		"#!no-check",
+		"# Insert your preferred key mappings here.",
+		"unmap gg",
+		"unmap t",
+		"unmap x",
+		"map go scrollToTop",
+		"map zz zoomReset",
+		"map zi zoomIn",
+		"map zo zoomOut",
+		"mapkey <c-c> <c-[>",
+		"mapkey <c-x:o> <s-delete>",
+		""
+	],
+	"linkHintCharacters": "aoeuidtnscpyglbjk",
+	"vimSync": true
+}

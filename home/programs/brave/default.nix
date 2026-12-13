@@ -17,6 +17,7 @@
       "hfjbmagddngcpeloejdejnfgbamkjaeg" # vimium c
       "elifhakcjgalahccnjkneoccemfahfoa" # markdown here
     ];
-
   };
+
+  xdg.configFile."vimium-c/settings.json".source = ./vimium-c-settings.json;
 }

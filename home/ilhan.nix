@@ -8,7 +8,7 @@
     ./programs/neovim.nix
     ./programs/direnv.nix
     ./programs/alacritty.nix
-    ./programs/brave.nix
+    ./programs/brave
     ./programs/keepassxc.nix
   ];
 
