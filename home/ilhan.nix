@@ -51,6 +51,11 @@
       merge-editor = "vimdiff";
     };
 
+    colors = {
+      "author" = "#dcdfe4";
+      "working_copy author" = "#dcdfe4";
+    };
+
     merge-tools.vimdiff.program = "nvim";
 
     signing = {
@@ -58,6 +63,10 @@
       behavior = "own";
       key = "~/.ssh/id_ed25519_signing";
     };
+  };
+
+  programs.delta.options = {
+    syntax-theme = "OneHalfDark";
   };
 
   home.file.".ssh/allowed_signers".text = ''
