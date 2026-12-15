@@ -32,7 +32,7 @@ let
       CompactMode = true;
       AdvancedSettings = true;
       HidePasswords = true;
-      HideUsernames = false;
+      HideUsernames = true;
     };
 
     Security = {
