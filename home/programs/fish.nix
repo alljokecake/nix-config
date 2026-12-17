@@ -1,5 +1,9 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 {
+  home.sessionPath = lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
+    "/opt/homebrew/bin"
+  ];
+
   programs.fish = {
     enable = true;
 
