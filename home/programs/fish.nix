@@ -24,6 +24,10 @@
 
       bind -M insert -m default \cf backward-char force-repaint
 
+      bind -M insert \cr history-pager
+      bind -M insert \cn down-or-search
+      bind -M insert \cp up-or-search
+
       set fish_cursor_default block
       set fish_cursor_insert block
       set fish_cursor_replace_one block
