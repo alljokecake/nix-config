@@ -473,7 +473,7 @@
       };
 
       window = {
-        decorations = "Full";
+        decorations = "Buttonless";
         title = " ";
 
         padding = {
@@ -486,7 +486,7 @@
           lines = 50;
         };
 
-        decorations_theme_variant = "Light";
+        decorations_theme_variant = "None";
       };
 
       terminal = {
