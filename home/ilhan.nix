@@ -10,6 +10,7 @@
     ./programs/alacritty.nix
     ./programs/brave
     ./programs/keepassxc.nix
+    ./programs/skim.nix
   ];
 
   home.stateVersion = "26.05";
@@ -21,7 +22,6 @@
     curlMinimal
     tree
     fd
-    skim
   ];
 
   # https://github.com/nix-community/home-manager/pull/9272
